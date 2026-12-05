@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+**/.git
+**/.env
+**/.env.*
+target
+dist
+node_modules
+*.log
